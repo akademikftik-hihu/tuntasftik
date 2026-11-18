@@ -47,9 +47,3 @@ Sistem ini mendukung pengelolaan data untuk 10 Program Studi jenjang S1:
 - **Ikon**: Font Awesome
 
 ---
-
-## 🚀 Cara Instalasi & Menjalankan
-
-1. **Clone repositori ini**
-   ```bash
-   git clone [https://github.com/username-anda/tuntas-ftik.git](https://github.com/username-anda/tuntas-ftik.git)
